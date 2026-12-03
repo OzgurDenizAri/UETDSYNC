@@ -9,7 +9,7 @@ Trip data is entered once; after operator approval it is sent to both systems au
 
 > **Source code is proprietary and not publicly available.** This repository documents the system's purpose, architecture and design decisions.
 
-![Trips dashboard](Screenshots/uetdsync-dashboard.png)
+![Trips dashboard](Screenshots/UETDSync.png)
 
 *Trips dashboard: U-ETDS and e-Waybill status, pending and failed jobs, and warnings for hazardous-goods trips close to loading time*
 
